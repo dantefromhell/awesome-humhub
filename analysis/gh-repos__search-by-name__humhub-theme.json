@@ -2044,7 +2044,7 @@
       "releases_url": "https://api.github.com/repos/lsnull/humhub-themes/releases{/id}",
       "deployments_url": "https://api.github.com/repos/lsnull/humhub-themes/deployments",
       "created_at": "2020-05-25T20:58:22Z",
-      "updated_at": "2023-01-16T00:04:27Z",
+      "updated_at": "2026-12-27T19:11:45Z",
       "pushed_at": "2020-06-13T08:27:40Z",
       "git_url": "git://github.com/lsnull/humhub-themes.git",
       "ssh_url": "git@github.com:lsnull/humhub-themes.git",
